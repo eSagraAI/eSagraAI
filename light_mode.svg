@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="560" viewBox="0 0 930 560" role="img" aria-label="eSagra profile card">
+  <title>eSagra — developer · open source · local AI</title>
+  <desc>Terminal card styled after fastfetch: geometric E monogram and system, tooling and focus sections.</desc>
+  <defs>
+    <linearGradient id="g-e" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#059669"/>
+      <stop offset=".5" stop-color="#0284c7"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+
+  <!-- no background: fully transparent -->
+
+  <!-- ASCII / monogram -->
+  <g transform="translate(50,80)">
+    <text x="0" y="0" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,'DejaVu Sans Mono',monospace" font-size="110" font-weight="700" fill="url(#g-e)" letter-spacing="6">E=</text>
+  </g>
+    <g transform="translate(52,190)" fill="url(#g-e)">
+    <rect x="-1"  y="-26" width="6"  height="21" rx="1.5"/>
+    <rect x="11"  y="-26" width="27" height="7" rx="1.5"/>
+    <rect x="44"  y="-26" width="27" height="7" rx="1.5"/>
+    <rect x="77"  y="-26" width="27" height="7" rx="1.5"/>
+    <rect x="110" y="-26" width="27" height="7" rx="1.5"/>
+    <rect x="11"  y="-12" width="27" height="7" rx="1.5"/>
+    <rect x="44"  y="-12" width="27" height="7" rx="1.5"/>
+    <rect x="77"  y="-12" width="27" height="7" rx="1.5"/>
+    <rect x="110" y="-12" width="27" height="7" rx="1.5"/>
+  </g>
+  <text x="52" y="246" font-family="'JetBrains Mono','Fira Code',ui-monospace,'DejaVu Sans Mono',monospace" font-size="13" fill="#475569" letter-spacing="1">// dev · os · ai</text>
+
+  <!-- info panel -->
+  <g transform="translate(232,52)" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,'DejaVu Sans Mono',monospace">
+
+    <!-- identity -->
+    <text x="2"  y="28"  font-size="21" fill="#0f172a" font-weight="700" letter-spacing="1.5">eSagra<tspan fill="#0284c7">@</tspan><tspan fill="#64748b">omarchy</tspan></text>
+    <text x="2"  y="62"  font-size="21" fill="#64748b" font-weight="400" letter-spacing="1.5">--------------</text>
+
+    <!-- // system -->
+    <text x="2" y="126" font-size="22" fill="#0284c7" font-weight="700">// system</text>
+    <g font-size="16.5">
+      <text x="2" y="156" fill="#64748b">OS</text>
+      <text x="30" y="156" fill="#e2e8f0" font-size="10.5">...................</text>
+      <text x="158" y="156" fill="#334155">Omarchy / Arch Linux</text>
+
+      <text x="2" y="178" fill="#64748b">CPU</text>
+      <text x="40" y="178" fill="#e2e8f0" font-size="10.5">.................</text>
+      <text x="158" y="178" fill="#334155">Ryzen 7 7800X3D</text>
+
+      <text x="2" y="200" fill="#64748b">GPU</text>
+      <text x="40" y="200" fill="#e2e8f0" font-size="10.5">.................</text>
+      <text x="158" y="200" fill="#334155">RTX 4070 SUPER 12GB</text>
+
+      <text x="2" y="222" fill="#64748b">Memory</text>
+      <text x="69" y="222" fill="#e2e8f0" font-size="10.5">............</text>
+      <text x="158" y="222" fill="#334155">32 GB DDR5</text>
+    </g>
+
+    <line x1="2" y1="244" x2="598" y2="244" stroke="#e2e8f0" stroke-width=".6"/>
+
+    <!-- // ai & tooling -->
+    <text x="2" y="270" font-size="22" fill="#7c3aed" font-weight="700">// ai &amp; tooling</text>
+    <g font-size="16.5">
+      <text x="2" y="300" fill="#64748b">Agents</text>
+      <text x="69" y="300" fill="#e2e8f0" font-size="10.5">............</text>
+      <text x="158" y="300" fill="#334155">Codex · Hermes · DSH · OpenCode</text>
+
+      <text x="2" y="322" fill="#64748b">Search</text>
+      <text x="69" y="322" fill="#e2e8f0" font-size="10.5">............</text>
+      <text x="158" y="322" fill="#334155">SearXNG · Crawl4AI</text>
+
+      <text x="2" y="344" fill="#64748b">Memory</text>
+      <text x="69" y="344" fill="#e2e8f0" font-size="10.5">............</text>
+      <text x="158" y="344" fill="#334155">Engram · Obsidian</text>
+
+      <text x="2" y="366" fill="#64748b">Local LLM</text>
+      <text x="99" y="366" fill="#e2e8f0" font-size="10.5">........</text>
+      <text x="158" y="366" fill="#334155">llama.cpp</text>
+    </g>
+
+    <line x1="2" y1="388" x2="598" y2="388" stroke="#e2e8f0" stroke-width=".6"/>
+
+    <!-- // focus -->
+    <text x="2" y="414" font-size="22" fill="#16a34a" font-weight="700">// focus</text>
+    <g>
+      <rect x="2"   y="426" width="146" height="26" rx="6" fill="none" stroke="#cbd5e1" stroke-width="1.1"/>
+      <rect x="158" y="426" width="136" height="26" rx="6" fill="none" stroke="#cbd5e1" stroke-width="1.1"/>
+      <rect x="302" y="426" width="134" height="26" rx="6" fill="none" stroke="#cbd5e1" stroke-width="1.1"/>
+      <rect x="446" y="426" width="152" height="26" rx="6" fill="none" stroke="#cbd5e1" stroke-width="1.1"/>
+      <g font-size="15" fill="#64748b" text-anchor="middle" letter-spacing=".5">
+        <text x="75"  y="443">open source</text>
+        <text x="227" y="443">ai agents</text>
+        <text x="370" y="443">local ai</text>
+        <text x="523" y="443">dev tooling</text>
+      </g>
+    </g>
+
+    <!-- prompt line -->
+    <text x="2" y="470" font-size="16.5" fill="#475569" font-weight="500">~ $ uplink --status <tspan fill="#16a34a">online</tspan><tspan fill="#0284c7">▊</tspan></text>
+  </g>
+</svg>
