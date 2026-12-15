@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="eSagra — building tools for the agent era">
+  <title>eSagra — building tools for the agent era</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050914"/><stop offset=".55" stop-color="#0a1024"/><stop offset="1" stop-color="#120a2a"/>
+    </linearGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/><stop offset=".45" stop-color="#38bdf8"/><stop offset=".75" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="28"/></filter>
+    <style>
+      .wave{animation:drift 9s ease-in-out infinite alternate}
+      .wave2{animation:drift 13s ease-in-out infinite alternate-reverse}
+      .fade{animation:fade 1.2s ease-out both}
+      .fade2{animation:fade 1.2s .25s ease-out both}
+      .fade3{animation:fade 1.2s .5s ease-out both}
+      .blink{animation:blink 1.1s steps(1) infinite}
+      .pulse{animation:pulse 2.4s ease-in-out infinite}
+      @keyframes drift{from{transform:translateX(-40px)}to{transform:translateX(40px)}}
+      @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+      @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+    </style>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity=".75">
+    <path class="wave" d="M-80 90 C 220 10, 420 150, 700 70 S 1120 20, 1300 90 L1300 -60 L-80 -60 Z" fill="url(#aurora)" opacity=".55"/>
+    <path class="wave2" d="M-80 150 C 260 70, 520 190, 820 110 S 1140 80, 1300 140 L1300 -40 L-80 -40 Z" fill="#22d3ee" opacity=".28"/>
+  </g>
+  <g fill="#e0f2fe">
+    <circle cx="120" cy="70" r="1.6" opacity=".8"/><circle cx="330" cy="44" r="1.2" opacity=".6"/>
+    <circle cx="610" cy="66" r="1.8" opacity=".7"/><circle cx="880" cy="40" r="1.3" opacity=".6"/>
+    <circle cx="1080" cy="84" r="1.7" opacity=".8"/><circle cx="980" cy="150" r="1.1" opacity=".5"/>
+  </g>
+  <g class="fade" transform="translate(72,96)">
+    <rect width="128" height="128" rx="30" fill="#0b1226" stroke="url(#aurora)" stroke-width="2.5"/>
+    <text x="64" y="88" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="72" font-weight="800" fill="url(#aurora)">E</text>
+    <circle class="pulse" cx="104" cy="24" r="6" fill="#4ade80"/>
+  </g>
+  <g font-family="'Segoe UI',Inter,system-ui,sans-serif">
+    <text class="fade" x="236" y="168" font-size="84" font-weight="800" letter-spacing="-1" fill="url(#txt)">eSagra</text>
+    <text class="fade2" x="240" y="216" font-size="30" font-weight="600" fill="#7dd3fc">Building tools for the agent era.</text>
+    <text class="fade3" x="240" y="258" font-size="21" fill="#94a3b8">Local-first · zero-knowledge · open source · Spain</text>
+  </g>
+  <g class="fade3" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="17">
+    <rect x="72" y="318" width="1056" height="58" rx="14" fill="#0b1226" stroke="#1e293b"/>
+    <text x="100" y="354" fill="#4ade80">~ $</text>
+    <text x="150" y="354" fill="#cbd5e1">agents ask · humans approve · secrets stay blind</text>
+    <text class="blink" x="742" y="354" fill="#38bdf8">▊</text>
+  </g>
+</svg>
