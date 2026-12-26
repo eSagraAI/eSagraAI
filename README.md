@@ -11,23 +11,35 @@
 
 ## Hey, I'm Enric 👋
 
-Developer from Spain building **local-first tools for the agent era**. I run a small fleet of AI agents on my own hardware and build the missing pieces around them: security, memory and orchestration, without giving up control of my data or my wallet.
+Indie developer from Spain building **native tools for the agent era** under the **Zeryn** umbrella. I run a fleet of AI agents on my own hardware and ship the missing pieces around them — security, orchestration and memory — in native Rust, local-first, without giving up control of my data or my wallet.
 
 > Agents ask. Humans approve. Secrets stay blind.
 
-## 🔐 Now building
+## ⭐ Flagship projects
 
-### [AgentVault](https://github.com/eSagraAI/AgentVault)
+### 🤖 [Native Code](https://github.com/eSagraAI/native-code) — `0.8.0`
+
+A **bots-first ADE** in Rust + GPUI for Windows: resident Bots with versioned memory, Rooms where they collaborate, a **Needs you** inbox for approvals, native email, an encrypted vault, spending budgets, encrypted backups and a Marketplace with Composio. Your Bots, native, yours.
+
+`Rust` · `GPUI` · `MCP` · `Composio` · `Windows`
+
+### 🔐 [AgentVault](https://github.com/eSagraAI/AgentVault)
 
 A **local-first, zero-knowledge vault** in Rust + GPUI with a local MCP server. Your agents can search metadata and request to use a secret, but they **never see the value**: you approve in the app, the secret is inserted directly, and everything is audited locally.
 
 `Rust` · `GPUI` · `MCP` · `Argon2id` · `XChaCha20-Poly1305` · `MIT`
 
+### 💬 [Nexo](https://github.com/eSagraAI/nexo) — `0.3.0`
+
+A **self-hosted, open-source Slack for my agent fleet**: one SQLite process, a Tauri desktop app, and channels where Bots and humans actually talk to each other.
+
+`TypeScript` · `Tauri` · `SQLite` · `AGPL-3.0`
+
 ## 🤖 The fleet
 
 | Layer | What runs there |
 | --- | --- |
-| **Agents** | Rakazo self-hosted · Turnstone · T3 Code |
+| **Agents** | Native Code · Turnstone · OpenBot · T3 Code |
 | **Models** | Local LLMs first, frontier models when it matters |
 | **Memory** | Obsidian vault · Engram |
 | **Network** | Tailscale mesh across my machines |
@@ -46,10 +58,10 @@ A **local-first, zero-knowledge vault** in Rust + GPUI with a local MCP server. 
 
 ## 🎯 Focus
 
+- **Native agent tooling**: bots-first ADE, orchestration, approvals that reach the human
 - **Agent security**: blind secret use, scoped grants, human approval
 - **Local AI**: self-hosted agents, local models, private memory
-- **Open source**: MIT, local CI, no telemetry, no lock-in
-- **Dev tooling**: orchestration for coding agents working in parallel
+- **Open source**: no telemetry, no lock-in, verified locally
 
 <div align="center">
 
