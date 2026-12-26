@@ -17,9 +17,9 @@ Indie developer from Spain building **native tools for the agent era** under the
 
 ## ⭐ Flagship projects
 
-### 🤖 [Native Code](https://github.com/eSagraAI/native-code) — `0.8.0`
+### 🤖 [Native Code](https://github.com/eSagraAI/native-code)
 
-A **bots-first ADE** in Rust + GPUI for Windows: resident Bots with versioned memory, Rooms where they collaborate, a **Needs you** inbox for approvals, native email, an encrypted vault, spending budgets, encrypted backups and a Marketplace with Composio. Your Bots, native, yours.
+A **bots-first ADE** in Rust + GPUI for Windows: resident Bots with versioned memory, Rooms where they collaborate, a **Needs you** inbox for approvals, **per-Bot Linux desktops in Docker**, native email, an encrypted vault, spending budgets, encrypted backups and a Marketplace with Composio. Your Bots, native, yours.
 
 `Rust` · `GPUI` · `MCP` · `Composio` · `Windows`
 
@@ -29,7 +29,7 @@ A **local-first, zero-knowledge vault** in Rust + GPUI with a local MCP server. 
 
 `Rust` · `GPUI` · `MCP` · `Argon2id` · `XChaCha20-Poly1305` · `MIT`
 
-### 💬 [Nexo](https://github.com/eSagraAI/nexo) — `0.3.0`
+### 💬 [Nexo](https://github.com/eSagraAI/nexo)
 
 A **self-hosted, open-source Slack for my agent fleet**: one SQLite process, a Tauri desktop app, and channels where Bots and humans actually talk to each other.
 
@@ -39,7 +39,7 @@ A **self-hosted, open-source Slack for my agent fleet**: one SQLite process, a T
 
 | Layer | What runs there |
 | --- | --- |
-| **Agents** | Native Code · Turnstone · OpenBot · T3 Code |
+| **Agents** | Native Code · OpenBot · Muse · T3 Code |
 | **Models** | Local LLMs first, frontier models when it matters |
 | **Memory** | Obsidian vault · Engram |
 | **Network** | Tailscale mesh across my machines |
