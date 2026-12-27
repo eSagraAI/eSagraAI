@@ -35,6 +35,12 @@ A **self-hosted, open-source Slack for my agent fleet**: one SQLite process, a T
 
 `TypeScript` · `Tauri` · `SQLite` · `AGPL-3.0`
 
+### 🧠 [Memorium](https://github.com/eSagraAI/MemoriuM)
+
+**Local-first, self-hosted persistent memory for CLI AI agents over MCP**: verifiable observations and approved skills with outcomes, in SQLite/FTS5, with human approval before anything is shared.
+
+`TypeScript` · `MCP` · `SQLite` · `MIT`
+
 ## 🤖 The fleet
 
 | Layer | What runs there |
