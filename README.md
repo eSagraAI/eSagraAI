@@ -47,7 +47,7 @@ A **self-hosted, open-source Slack for my agent fleet**: one SQLite process, a T
 | --- | --- |
 | **Agents** | Native Code · OpenBot · Muse · T3 Code |
 | **Models** | Local LLMs first, frontier models when it matters |
-| **Memory** | Obsidian vault · Engram |
+| **Memory** | Obsidian vault · Memorium |
 | **Network** | Tailscale mesh across my machines |
 | **Principle** | Zero spend unless it clearly earns it |
 
