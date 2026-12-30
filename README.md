@@ -41,7 +41,7 @@ A **local-first, zero-knowledge vault** in Rust + GPUI with a local MCP server. 
 | --- | --- |
 | **Agents** | Native Code · OpenBot · Muse · T3 Code |
 | **Models** | Local LLMs first, frontier models when it matters |
-| **Memory** | Obsidian vault · Memorium |
+| **Memory** | Memorium |
 | **Network** | Tailscale mesh across my machines |
 | **Principle** | Zero spend unless it clearly earns it |
 
@@ -53,7 +53,6 @@ A **local-first, zero-knowledge vault** in Rust + GPUI with a local MCP server. 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
 
 ## 🎯 Focus
