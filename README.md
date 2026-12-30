@@ -29,12 +29,6 @@ A **local-first, zero-knowledge vault** in Rust + GPUI with a local MCP server. 
 
 `Rust` · `GPUI` · `MCP` · `Argon2id` · `XChaCha20-Poly1305` · `MIT`
 
-### 💬 [Nexo](https://github.com/eSagraAI/nexo)
-
-A **self-hosted, open-source Slack for my agent fleet**: one SQLite process, a Tauri desktop app, and channels where Bots and humans actually talk to each other.
-
-`TypeScript` · `Tauri` · `SQLite` · `AGPL-3.0`
-
 ### 🧠 [Memorium](https://github.com/eSagraAI/MemoriuM)
 
 **Local-first, self-hosted persistent memory for CLI AI agents over MCP**: verifiable observations and approved skills with outcomes, in SQLite/FTS5, with human approval before anything is shared.
